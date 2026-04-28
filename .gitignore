@@ -37,3 +37,14 @@ next-env.d.ts
 # IDE
 .vscode/
 .idea/
+
+# Dev-only directories
+/screenshots/
+/photos/
+/logo/
+/.claude/
+/scripts/
+
+# Docs
+For\ Jeyla.md
+JEYLA_TEKSTIL_PROJECT.md
